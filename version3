@@ -1,0 +1,2 @@
+version 3
+print("division:", 10/2)
